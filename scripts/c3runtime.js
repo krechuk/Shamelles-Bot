@@ -1428,6 +1428,7 @@ function or(l, r)
 
 self.C3_ExpressionFuncs = [
 		() => "file",
+		() => 1,
 		p => {
 			const f0 = p._GetNode(0).GetBoundMethod();
 			return () => f0("Telegram.WebApp.initDataUnsafe.user.first_name");
@@ -1453,7 +1454,6 @@ self.C3_ExpressionFuncs = [
 		},
 		() => 0,
 		() => 50,
-		() => 1,
 		() => 0.5,
 		() => 0.7,
 		() => 100,
