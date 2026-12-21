@@ -1473,6 +1473,15 @@ self.C3_ExpressionFuncs = [
 			const n3 = p._GetNode(3);
 			return () => n0.ExpObject(0, f1(f2(n3.ExpObject())));
 		},
+		() => "Content-Type",
+		() => "application/json",
+		() => "https://shamelleskrembot.vana60001.workers.dev/",
+		p => {
+			const v0 = p._GetNode(0).GetVar();
+			const n1 = p._GetNode(1);
+			return () => (((((("{\"text\":\"" + "Пользователь") + v0.GetValue()) + "получл(а) предсказание") + "\n") + n1.ExpObject()) + "\"}");
+		},
+		() => "POST",
 		() => "Ничего :)"
 ];
 
