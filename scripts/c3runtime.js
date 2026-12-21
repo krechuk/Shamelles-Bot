@@ -1481,7 +1481,7 @@ self.C3_ExpressionFuncs = [
 		p => {
 			const v0 = p._GetNode(0).GetVar();
 			const n1 = p._GetNode(1);
-			return () => (((("Пользователь @" + v0.GetValue()) + "получл(а) предсказание") + "\n") + n1.ExpObject());
+			return () => (((("Пользователь @" + v0.GetValue()) + " получл(а) предсказание") + "\n") + n1.ExpObject());
 		},
 		() => "POST",
 		() => "Ничего :)",
