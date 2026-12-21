@@ -1428,10 +1428,14 @@ function or(l, r)
 
 self.C3_ExpressionFuncs = [
 		() => "file",
-		() => 1,
+		() => 0.5,
 		p => {
 			const v0 = p._GetNode(0).GetVar();
 			return () => v0.GetValue();
+		},
+		p => {
+			const v0 = p._GetNode(0).GetVar();
+			return () => ("@" + v0.GetValue());
 		},
 		p => {
 			const f0 = p._GetNode(0).GetBoundMethod();
@@ -1450,7 +1454,7 @@ self.C3_ExpressionFuncs = [
 		},
 		() => 50,
 		() => 0,
-		() => 0.5,
+		() => 1,
 		() => 0.7,
 		() => 100,
 		() => 0.3,
