@@ -14,8 +14,8 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.System.Cnds.OnLayoutStart,
 		C3.Plugins.AJAX.Acts.RequestFile,
 		C3.Plugins.System.Acts.Wait,
+		C3.JavaScriptInEvents.EventSheet1_Event1_Act3,
 		C3.Plugins.Text.Acts.SetText,
-		C3.Plugins.Browser.Exps.ExecJS,
 		C3.Plugins.Sprite.Acts.LoadURL,
 		C3.Plugins.System.Cnds.EveryTick,
 		C3.Behaviors.Rotate.Acts.SetSpeed,
@@ -24,6 +24,8 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Text.Acts.SetOpacity,
 		C3.Plugins.Text.Exps.Opacity,
 		C3.Plugins.Touch.Cnds.OnTouchObject,
+		C3.Plugins.System.Cnds.Compare,
+		C3.Plugins.Sprite.Exps.Opacity,
 		C3.Plugins.Text.Acts.SetInstanceVar,
 		C3.Plugins.Sprite.Acts.SetOpacity,
 		C3.Plugins.System.Acts.SetVar,
@@ -65,9 +67,14 @@ self.C3_JsPropNameTable = [
 	{Array: 0},
 	{AJAX: 0},
 	{Browser: 0},
+	{Text2: 0},
 	{ButtonsDown: 0},
 	{RotSpeed: 0},
-	{tickSpeed: 0}
+	{tickSpeed: 0},
+	{UserName: 0},
+	{FirstName: 0},
+	{UserID: 0},
+	{avatarURL: 0}
 ];
 
 self.InstanceType = {
@@ -91,5 +98,6 @@ self.InstanceType = {
 	Array: class extends self.IArrayInstance {},
 	AJAX: class extends self.IInstance {},
 	Browser: class extends self.IInstance {},
+	Text2: class extends self.ITextInstance {},
 	ButtonsDown: class extends self.ISpriteInstance {}
 }
