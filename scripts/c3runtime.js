@@ -1437,6 +1437,7 @@ self.C3_ExpressionFuncs = [
 			const v0 = p._GetNode(0).GetVar();
 			return () => ("@" + v0.GetValue());
 		},
+		() => "v1.0.0.5",
 		p => {
 			const f0 = p._GetNode(0).GetBoundMethod();
 			const n1 = p._GetNode(1);
@@ -1475,6 +1476,7 @@ self.C3_ExpressionFuncs = [
 		},
 		() => "Content-Type",
 		() => "application/json",
+		() => "send",
 		() => "https://shamelleskrembot.vana60001.workers.dev/",
 		p => {
 			const v0 = p._GetNode(0).GetVar();
