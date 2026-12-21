@@ -40,6 +40,9 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Arr.Exps.At,
 		C3.Plugins.System.Exps.random,
 		C3.Plugins.Arr.Exps.Height,
+		C3.Plugins.AJAX.Acts.SetHeader,
+		C3.Plugins.AJAX.Acts.Post,
+		C3.Plugins.Text.Exps.Text,
 		C3.Plugins.System.Cnds.Else,
 		C3.Plugins.AJAX.Cnds.OnAnyComplete,
 		C3.Plugins.AJAX.Cnds.OnAnyError
