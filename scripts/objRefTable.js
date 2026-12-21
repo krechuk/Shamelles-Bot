@@ -13,8 +13,9 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Browser,
 		C3.Plugins.System.Cnds.OnLayoutStart,
 		C3.Plugins.AJAX.Acts.RequestFile,
+		C3.Plugins.Sprite.Acts.SetScale,
 		C3.Plugins.System.Acts.Wait,
-		C3.JavaScriptInEvents.EventSheet1_Event1_Act3,
+		C3.JavaScriptInEvents.EventSheet1_Event1_Act4,
 		C3.Plugins.Text.Acts.SetText,
 		C3.Plugins.Sprite.Acts.LoadURL,
 		C3.Plugins.System.Cnds.EveryTick,
@@ -39,9 +40,6 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Arr.Exps.At,
 		C3.Plugins.System.Exps.random,
 		C3.Plugins.Arr.Exps.Height,
-		C3.Plugins.AJAX.Acts.SetHeader,
-		C3.Plugins.AJAX.Acts.Post,
-		C3.Plugins.Text.Exps.Text,
 		C3.Plugins.System.Cnds.Else,
 		C3.Plugins.AJAX.Cnds.OnAnyComplete,
 		C3.Plugins.AJAX.Cnds.OnAnyError
@@ -73,13 +71,16 @@ self.C3_JsPropNameTable = [
 	{AJAX: 0},
 	{Browser: 0},
 	{Text2: 0},
+	{Block: 0},
+	{Эллипс: 0},
 	{ButtonsDown: 0},
 	{RotSpeed: 0},
 	{tickSpeed: 0},
 	{UserName: 0},
 	{FirstName: 0},
 	{UserID: 0},
-	{avatarURL: 0}
+	{avatarURL: 0},
+	{Score: 0}
 ];
 
 self.InstanceType = {
@@ -104,5 +105,7 @@ self.InstanceType = {
 	AJAX: class extends self.IInstance {},
 	Browser: class extends self.IInstance {},
 	Text2: class extends self.ITextInstance {},
+	Block: class extends self.ISpriteInstance {},
+	Эллипс: class extends self.ISpriteInstance {},
 	ButtonsDown: class extends self.ISpriteInstance {}
 }

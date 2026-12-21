@@ -1428,6 +1428,7 @@ function or(l, r)
 
 self.C3_ExpressionFuncs = [
 		() => "file",
+		() => 0.3,
 		() => 0.5,
 		p => {
 			const v0 = p._GetNode(0).GetVar();
@@ -1437,7 +1438,7 @@ self.C3_ExpressionFuncs = [
 			const v0 = p._GetNode(0).GetVar();
 			return () => ("@" + v0.GetValue());
 		},
-		() => "v1.0.0.6",
+		() => "v1.0.0.7",
 		p => {
 			const f0 = p._GetNode(0).GetBoundMethod();
 			const n1 = p._GetNode(1);
@@ -1458,7 +1459,6 @@ self.C3_ExpressionFuncs = [
 		() => 1,
 		() => 0.7,
 		() => 100,
-		() => 0.3,
 		() => 1000,
 		() => 3,
 		() => -20,
@@ -1474,16 +1474,6 @@ self.C3_ExpressionFuncs = [
 			const n3 = p._GetNode(3);
 			return () => n0.ExpObject(0, f1(f2(n3.ExpObject())));
 		},
-		() => "Content-Type",
-		() => "application/json",
-		() => "send",
-		() => "https://shamelleskrembot.vana60001.workers.dev/",
-		p => {
-			const v0 = p._GetNode(0).GetVar();
-			const n1 = p._GetNode(1);
-			return () => (((("Пользователь @" + v0.GetValue()) + " получл(а) предсказание") + "\n") + n1.ExpObject());
-		},
-		() => "POST",
 		() => "Ничего :)",
 		() => "Ошибка"
 ];
