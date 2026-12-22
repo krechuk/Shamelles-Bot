@@ -1438,7 +1438,7 @@ self.C3_ExpressionFuncs = [
 			const v0 = p._GetNode(0).GetVar();
 			return () => ("@" + v0.GetValue());
 		},
-		() => "v1.0.0.7",
+		() => "v1.0.0.8",
 		p => {
 			const f0 = p._GetNode(0).GetBoundMethod();
 			const n1 = p._GetNode(1);
